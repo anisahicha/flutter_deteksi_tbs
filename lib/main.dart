@@ -1,0 +1,23 @@
+import 'package:flutter/material.dart'; 
+import 'pages/home_page.dart'; 
+ 
+void main() { 
+  runApp(const GestureApp()); 
+} 
+ 
+class GestureApp extends StatelessWidget { 
+  const GestureApp({super.key}); 
+ 
+  @override 
+  Widget build(BuildContext context) { 
+    return MaterialApp( 
+      debugShowCheckedModeBanner: false, 
+      title: "Deteksi Kematangan", 
+      theme: ThemeData( 
+        useMaterial3: true, 
+        fontFamily: "Roboto", 
+      ), 
+      home: const HomePage(), 
+    ); 
+  } 
+} 

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['Janjang kosong', 'Kurang masak', 'TBS abnormal', 'TBS masak', 'TBS mentah', 'Terlalu masak']
+
+roboflow:
+  workspace: achmad-fahri-x6r0k
+  project: oil-palm-fruit-ripeness-7r3zr
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/achmad-fahri-x6r0k/oil-palm-fruit-ripeness-7r3zr/dataset/1
